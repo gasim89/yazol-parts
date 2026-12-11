@@ -1,0 +1,144 @@
+{
+ "file": "yazol-v83.apk",
+ "size": 277371623,
+ "sha256": "d8dbc0a22662ceb228827c9b7489ebb5e84eb4ea4a6f259835db3a6cea49fb31",
+ "md5": "e701d57ee344885dc322af2bfacc45d8",
+ "partSize": 10485760,
+ "parts": [
+  {
+   "name": "yazol-v83.part00",
+   "size": 10485760,
+   "sha256": "bfac39a633a02c5f50b016cc0d029a0dc8d067158c29b73e72bd3e166f973778"
+  },
+  {
+   "name": "yazol-v83.part01",
+   "size": 10485760,
+   "sha256": "4962e6ad7fa292117d69075b7410045f778f28fc2232b413a2c372c9699c31f9"
+  },
+  {
+   "name": "yazol-v83.part02",
+   "size": 10485760,
+   "sha256": "aef9b3eff97c7821b4cf16013740d5a2ee2b4181f5630a537a1813ef7eb36fdc"
+  },
+  {
+   "name": "yazol-v83.part03",
+   "size": 10485760,
+   "sha256": "e3b8ac4fd48eebbb2139e2e73eefabaf934fe4b92c386966f66907cb2b76ddc1"
+  },
+  {
+   "name": "yazol-v83.part04",
+   "size": 10485760,
+   "sha256": "ec69d5da69ed62ed715c596a5ed7b26cc21300aacf77ed1fb0e51ad543411626"
+  },
+  {
+   "name": "yazol-v83.part05",
+   "size": 10485760,
+   "sha256": "9fd77bcdf482c34359adc6c5a1f9bc4fdf168699e7cd21e3948f556c198b7c17"
+  },
+  {
+   "name": "yazol-v83.part06",
+   "size": 10485760,
+   "sha256": "d77ed5a8ee9cee3c034ee03890a2e1e639566726a57835de4a8a1d69ec137c37"
+  },
+  {
+   "name": "yazol-v83.part07",
+   "size": 10485760,
+   "sha256": "e79d485996038685c98ea73b5389e2800ef25ca943e92dad90f681ee7bc81adc"
+  },
+  {
+   "name": "yazol-v83.part08",
+   "size": 10485760,
+   "sha256": "f39c2bd023a826c70780daaf5d9cdd8183ae05910b3c4f34b5d88166ae6ec419"
+  },
+  {
+   "name": "yazol-v83.part09",
+   "size": 10485760,
+   "sha256": "73c7da9cbbecb85545fa27c3edf7dcf381500fb5d837b2825b8033a0c9d115d1"
+  },
+  {
+   "name": "yazol-v83.part10",
+   "size": 10485760,
+   "sha256": "595a6b579ea6c82040e04eb4248fdcdd70cab79e51c6241e55c3b680448e634e"
+  },
+  {
+   "name": "yazol-v83.part11",
+   "size": 10485760,
+   "sha256": "7f5764b8c78a5ca246c88c5e7686da6271716c0515e80dc77ebd5c379dc74f09"
+  },
+  {
+   "name": "yazol-v83.part12",
+   "size": 10485760,
+   "sha256": "a63ae2fdbdb845de475c3ec6488892bca6babd62d64a30cddabc0c4474838c98"
+  },
+  {
+   "name": "yazol-v83.part13",
+   "size": 10485760,
+   "sha256": "bb68771ae26088cb1245699ae326646f357bee893a0fcdb4d6c6b87d82f32502"
+  },
+  {
+   "name": "yazol-v83.part14",
+   "size": 10485760,
+   "sha256": "4c2591fb62ce2ea26154f21e7102138a63261b65c42126a6f807d5a9ee63f9a7"
+  },
+  {
+   "name": "yazol-v83.part15",
+   "size": 10485760,
+   "sha256": "746d5267186be853ce35c4af9e7006a864dbb1cff7c1ff1b74d9d65226e3bd16"
+  },
+  {
+   "name": "yazol-v83.part16",
+   "size": 10485760,
+   "sha256": "19eb759790fe690beac8282294a2911deb9c008c1abc56db24f1d539d2e70a8e"
+  },
+  {
+   "name": "yazol-v83.part17",
+   "size": 10485760,
+   "sha256": "889be943d2191480a658478b1e09ab4cc40d5d798a1a117e2ab0f03103d9e298"
+  },
+  {
+   "name": "yazol-v83.part18",
+   "size": 10485760,
+   "sha256": "b63ae67146a484f92e704b959bacb14a9d0f795d3b645efc2f013f1be66aea17"
+  },
+  {
+   "name": "yazol-v83.part19",
+   "size": 10485760,
+   "sha256": "439ed634f18cc5578840edd7202b4f4e5f60c4333d5090f50ea8ae6d60a0d38a"
+  },
+  {
+   "name": "yazol-v83.part20",
+   "size": 10485760,
+   "sha256": "4b52e14d488935e4ce5b3017fdfb30762243a63636307b93fab1ea0d990cb821"
+  },
+  {
+   "name": "yazol-v83.part21",
+   "size": 10485760,
+   "sha256": "61dc36a53ccb89e84c185a1435ebf81962f1e5b633910e12dc25b58b79b40e7b"
+  },
+  {
+   "name": "yazol-v83.part22",
+   "size": 10485760,
+   "sha256": "092212199fa697155588c52126116b141aef575e3114c67133b8011f153a2135"
+  },
+  {
+   "name": "yazol-v83.part23",
+   "size": 10485760,
+   "sha256": "db5d4e0171dc4675f1fb715e5a10fc7300a8893dec2ee23b1937e2248cc4308e"
+  },
+  {
+   "name": "yazol-v83.part24",
+   "size": 10485760,
+   "sha256": "9bfe1dc68af17e0116194e08db515f193c867250a7dadf936a08913da1d2f39c"
+  },
+  {
+   "name": "yazol-v83.part25",
+   "size": 10485760,
+   "sha256": "9507d29ed482cb3fc75032c0ad703806c06f7c8014cf20519f071e96d8630b15"
+  },
+  {
+   "name": "yazol-v83.part26",
+   "size": 4741863,
+   "sha256": "004a2460e52b2c3363eda34e62c48edaf691ca169e26eb3df444095292d8e1c6"
+  }
+ ]
+}
